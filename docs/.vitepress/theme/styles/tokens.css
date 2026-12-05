@@ -1,0 +1,197 @@
+:root {
+  --indigotile-paper: #f6f4ee;
+  --indigotile-surface: #fdfcf8;
+  --indigotile-stone: #ece8de;
+  --indigotile-stone-soft: #f2efe7;
+  --indigotile-ink: #1a2230;
+  --indigotile-ink-soft: #313c4e;
+  --indigotile-muted: #566376;
+  --indigotile-border: #dcd6c8;
+  --indigotile-border-strong: #c4bca9;
+  --indigotile-indigo: #233d63;
+  --indigotile-indigo-deep: #182c4a;
+  --indigotile-indigo-soft: #e9eff7;
+  --indigotile-seal: #9e3b2b;
+  --indigotile-seal-soft: #faeae7;
+  --indigotile-jade: #20664a;
+  --indigotile-jade-soft: #e6f4ee;
+  --indigotile-amber: #8f5c16;
+  --indigotile-amber-soft: #fbf2e3;
+  --indigotile-shadow-sm: 0 2px 10px rgba(26, 34, 48, 0.05);
+  --indigotile-shadow-md: 0 10px 30px rgba(26, 34, 48, 0.08);
+  --indigotile-radius-sm: 6px;
+  --indigotile-radius-md: 12px;
+  --indigotile-radius-pill: 999px;
+  --indigotile-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Inter", system-ui, -apple-system, sans-serif;
+  --indigotile-font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", Georgia, serif;
+  --indigotile-font-mono: "JetBrains Mono", "Cascadia Code", Consolas, "Courier New", monospace;
+  --indigotile-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--indigotile-paper);
+  color: var(--indigotile-ink);
+  font-family: var(--indigotile-font-sans);
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--indigotile-paper);
+  background-image:
+    radial-gradient(circle at 14% 8%, rgba(35, 61, 99, 0.045), transparent 36%),
+    radial-gradient(circle at 86% 24%, rgba(158, 59, 43, 0.03), transparent 32%);
+  color: var(--indigotile-ink);
+}
+
+a {
+  color: var(--indigotile-indigo);
+  text-decoration: none;
+  transition: color 0.18s var(--indigotile-ease);
+}
+
+a:hover {
+  color: var(--indigotile-indigo-deep);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--indigotile-ink);
+  line-height: 1.32;
+  margin-top: 0;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-family: var(--indigotile-font-serif);
+  font-size: clamp(1.68rem, 3vw, 2.32rem);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-family: var(--indigotile-font-serif);
+  font-size: clamp(1.26rem, 2.1vw, 1.56rem);
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.42rem;
+  border-bottom: 1px solid var(--indigotile-border);
+}
+
+h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin: 0 0 0.95rem;
+  color: var(--indigotile-ink-soft);
+}
+
+ul,
+ol {
+  margin: 0 0 1rem;
+  padding-left: 1.35rem;
+  color: var(--indigotile-ink-soft);
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+code {
+  font-family: var(--indigotile-font-mono);
+  font-size: 0.88em;
+  background: var(--indigotile-stone);
+  color: var(--indigotile-indigo-deep);
+  padding: 0.12rem 0.38rem;
+  border-radius: 4px;
+}
+
+pre {
+  font-family: var(--indigotile-font-mono);
+  font-size: 0.86rem;
+  line-height: 1.58;
+  background: #1c2432;
+  color: #edf1f7;
+  padding: 1rem 1.15rem;
+  border-radius: var(--indigotile-radius-md);
+  overflow-x: auto;
+  margin: 1rem 0 1.25rem;
+}
+
+pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.1rem;
+  border-left: 3px solid var(--indigotile-indigo);
+  background: var(--indigotile-indigo-soft);
+  border-radius: 0 var(--indigotile-radius-sm) var(--indigotile-radius-sm) 0;
+  color: var(--indigotile-ink);
+}
+
+blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.indigotile-mono {
+  font-family: var(--indigotile-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Progressive enhancement default: 100% visible in static HTML */
+.indigotile-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+html.indigotile-anim-ready .indigotile-reveal.indigotile-pending-reveal {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+html.indigotile-anim-ready .indigotile-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.45s var(--indigotile-ease), transform 0.45s var(--indigotile-ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .indigotile-reveal,
+  html.indigotile-anim-ready .indigotile-reveal.indigotile-pending-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
