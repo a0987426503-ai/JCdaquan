@@ -289,6 +289,31 @@ export const BRANDS: BrandRecord[] = [
   },
   {
     rank: 8,
+    id: 'guangsuyun',
+    slug: 'guangsuyun',
+    name: '光速云',
+    badge: '直达注册 · 多梯度',
+    tier: 'extended',
+    lineType: '跨境多区节点调度',
+    protocols: ['Trojan', 'Shadowsocks', 'Clash / Shadowrocket / v2rayN 通用'],
+    aiFocus: '适合常规海外检索、AI 对话窗口常驻与多区域节点切换。',
+    streamingFocus: '覆盖常见国际流媒体地区入口，配合客户端规则分流使用。',
+    workflowSummary:
+      '多梯度月付/年付可选，采用直达注册机制开放选购；具体档位与结算价以服务商页面为准。',
+    compactPlanSummary:
+      '多梯度月付/年付可选，具体档位与结算价以服务商页面为准；页面直达注册即可查阅最新套餐与周期配置。',
+    hasMonthly: true,
+    hasAnnual: true,
+    hasPayg: false,
+    hasCoupon: false,
+    affiliate: AFFILIATES.guangsuyun,
+    profilePath: '/brand-scrolls/guangsuyun.html',
+    plans: [],
+    pros: ['直达注册入口明确，支持主流第三方客户端标准订阅导入。'],
+    caveats: ['具体流量配额、在线终端限制及实时定价以服务商结算页为准，建议先月付试测。'],
+  },
+  {
+    rank: 9,
     id: 'edgenova',
     slug: 'edgenova',
     name: '边缘节点',
@@ -313,7 +338,7 @@ export const BRANDS: BrandRecord[] = [
     caveats: ['具体套餐配额、节点倍率与结算价以服务商页面为准，建议先月付后长订。'],
   },
   {
-    rank: 9,
+    rank: 10,
     id: 'kexinyun',
     slug: 'kexinyun',
     name: '可信云',
@@ -338,7 +363,7 @@ export const BRANDS: BrandRecord[] = [
     caveats: ['具体节点清单、流量周期及实时定价以服务商官网展示为准。'],
   },
   {
-    rank: 10,
+    rank: 11,
     id: 'shunyun',
     slug: 'shunyun',
     name: '瞬云',
@@ -363,7 +388,7 @@ export const BRANDS: BrandRecord[] = [
     caveats: ['建议首次选择最短月付周期实测晚间 20:00—23:00 稳健度。'],
   },
   {
-    rank: 11,
+    rank: 12,
     id: 'sujie',
     slug: 'sujie',
     name: '速界',
@@ -388,7 +413,7 @@ export const BRANDS: BrandRecord[] = [
     caveats: ['具体套餐配额与节点开放范围以服务商实时页面为准。'],
   },
   {
-    rank: 12,
+    rank: 13,
     id: 'guangnianti',
     slug: 'guangnianti',
     name: '光年梯',
@@ -413,7 +438,7 @@ export const BRANDS: BrandRecord[] = [
     caveats: ['实际节点数量与流量单价以服务商控制台最新公布为准。'],
   },
   {
-    rank: 13,
+    rank: 14,
     id: 'kuaili',
     slug: 'kuaili',
     name: '快狸快狸',
@@ -438,7 +463,7 @@ export const BRANDS: BrandRecord[] = [
     caveats: ['具体档位、并发限制及最新优惠说明以服务商页为准。'],
   },
   {
-    rank: 14,
+    rank: 15,
     id: 'yuntu',
     slug: 'yuntu',
     name: '云图机场',
@@ -463,7 +488,7 @@ export const BRANDS: BrandRecord[] = [
     caveats: ['无固定公开折扣码，具体价格与优惠活动以结算页为准。'],
   },
   {
-    rank: 15,
+    rank: 16,
     id: 'kunpeng',
     slug: 'kunpeng',
     name: '鲲鹏加速',

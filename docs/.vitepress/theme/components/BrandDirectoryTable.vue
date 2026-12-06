@@ -40,7 +40,7 @@ function clearCompare() {
   <div class="indigotile-panel indigotile-reveal" data-indigotile-brand-directory>
     <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 12px;">
       <div>
-        <h2 style="margin: 0; border: 0; padding: 0;">15 家机场品牌档案与选型榜单</h2>
+        <h2 style="margin: 0; border: 0; padding: 0;">16 家机场品牌档案与选型榜单</h2>
         <p style="margin: 4px 0 0; font-size: 0.88rem;">
           聚焦 AI 工具稳定性、流媒体地区解锁与跨境办公效率；支持勾选 2–4 家进入横向对比。
         </p>

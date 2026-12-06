@@ -1,12 +1,12 @@
 ---
-title: 收录 15 家机场品牌档案卷宗：套餐结构、协议支持与优惠入口
-description: 15 家机场品牌独立档案数据库入口索引，包含固定前两名（环球梯、大佬云）与扩展梯队详细参数页。
+title: 收录 16 家机场品牌档案卷宗：套餐结构、协议支持与优惠入口
+description: 16 家机场品牌独立档案数据库入口索引，包含固定前两名（环球梯、大佬云）与扩展梯队详细参数页。
 template: brand-profile
 updatedAt: 2026-12-05
-answerFirst: 本卷宗目录集中索引全站建档的 15 家服务商独立档案卡。第 1 顺位主推环球梯（优惠码 HQ66）另附万字级深度评测长文；第 2 至第 15 名均提供独立属性档案与直达注册入口。
+answerFirst: 本卷宗目录集中索引全站建档的 16 家服务商独立档案卡。第 1 顺位主推环球梯（优惠码 HQ66）另附万字级深度评测长文；第 2 至第 16 名均提供独立属性档案与直达注册入口。
 ---
 
-# 收录 15 家机场品牌档案卷宗：套餐结构、协议支持与优惠入口
+# 收录 16 家机场品牌档案卷宗：套餐结构、协议支持与优惠入口
 
 点击任一品牌卡片可进入该服务商的独立数据库卷宗，查看协议生态、AI/流媒体适配定位及完整套餐清单。
 
@@ -22,7 +22,7 @@ answerFirst: 本卷宗目录集中索引全站建档的 15 家服务商独立档
   - [#4 云界线档案](/brand-scrolls/yunjiexian.html)（优惠码 `yjx888`）
   - [#5 闪电鼠档案](/brand-scrolls/shandianshu.html)（优惠码 `sds88`）
   - [#6 神行加速档案](/brand-scrolls/shenxing.html)（优惠码 `sx0077`）
-- **扩展梯队（#7–#15）**
-  - [#7 极连云](/brand-scrolls/jilianyun.html)（`JLY888`） · [#8 边缘节点](/brand-scrolls/edgenova.html)（`xk808`） · [#9 可信云](/brand-scrolls/kexinyun.html)（`kxy80`）
-  - [#10 瞬云](/brand-scrolls/shunyun.html)（直达注册） · [#11 速界](/brand-scrolls/sujie.html)（`sujie888`） · [#12 光年梯](/brand-scrolls/guangnianti.html)（`GNT80`）
-  - [#13 快狸快狸](/brand-scrolls/kuaili.html)（`kl888`） · [#14 云图机场](/brand-scrolls/yuntu.html)（直达注册） · [#15 鲲鹏加速](/brand-scrolls/kunpeng.html)（直达注册）
+- **扩展梯队（#7–#16）**
+  - [#7 极连云](/brand-scrolls/jilianyun.html)（`JLY888`） · [#8 光速云](/brand-scrolls/guangsuyun.html)（直达注册） · [#9 边缘节点](/brand-scrolls/edgenova.html)（`xk808`）
+  - [#10 可信云](/brand-scrolls/kexinyun.html)（`kxy80`） · [#11 瞬云](/brand-scrolls/shunyun.html)（直达注册） · [#12 速界](/brand-scrolls/sujie.html)（`sujie888`）
+  - [#13 光年梯](/brand-scrolls/guangnianti.html)（`GNT80`） · [#14 快狸快狸](/brand-scrolls/kuaili.html)（`kl888`） · [#15 云图机场](/brand-scrolls/yuntu.html)（直达注册） · [#16 鲲鹏加速](/brand-scrolls/kunpeng.html)（直达注册）

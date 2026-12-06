@@ -75,7 +75,7 @@ export const CONTENT_CATALOG: ContentIndexItem[] = [
     updatedAt: '2026-12-05',
   },
   {
-    title: '15 家主流机场多维度横向对比：线路属性、优惠码与场景适配',
+    title: '16 家主流机场多维度横向对比：线路属性、优惠码与场景适配',
     href: '/indigo-catalog/compare.html',
     category: 'brand',
     categoryLabel: '品牌对比',
@@ -105,12 +105,12 @@ export const CONTENT_CATALOG: ContentIndexItem[] = [
     updatedAt: '2026-12-05',
   },
   {
-    title: '收录 15 家机场品牌档案卷宗：套餐结构、协议支持与优惠入口',
+    title: '收录 16 家机场品牌档案卷宗：套餐结构、协议支持与优惠入口',
     href: '/brand-scrolls/',
     category: 'brand',
     categoryLabel: '品牌档案',
     templateType: '品牌数据库',
-    summary: '汇总 15 家机场独立档案与直达入口索引。',
+    summary: '汇总 16 家机场独立档案与直达入口索引。',
     keywords: ['品牌档案', '大佬云', '榴莲云', '云界线', '闪电鼠', '神行加速'],
     updatedAt: '2026-12-05',
   },

@@ -38,7 +38,7 @@ const latestUpdates = CONTENT_CATALOG.slice(0, 6);
 
       <h1>2026 机场推荐与梯子选型档案库：AI 工具、流媒体与跨境工作流实测索引</h1>
       <p style="margin-bottom: 0; max-width: 86ch;">
-        不同于泛泛罗列跑分的宣传榜，本档案库从 <strong>ChatGPT / Claude / Cursor 对话连续性</strong>、<strong>Netflix / Disney+ / TikTok 地区识别属性</strong> 与 <strong>晚高峰 20:00—23:00 跨境协作稳健度</strong> 出发，客观记录 15 家主流服务的真实梯度与配置规范。初次购入务必先走短周期或月付验证本地宽带兼容性。
+        不同于泛泛罗列跑分的宣传榜，本档案库从 <strong>ChatGPT / Claude / Cursor 对话连续性</strong>、<strong>Netflix / Disney+ / TikTok 地区识别属性</strong> 与 <strong>晚高峰 20:00—23:00 跨境协作稳健度</strong> 出发，客观记录 16 家主流服务的真实梯度与配置规范。初次购入务必先走短周期或月付验证本地宽带兼容性。
       </p>
 
       <form class="indigotile-search-bar" action="/cost-estimator/search.html" method="get" @submit.prevent="goSearch">
@@ -176,7 +176,7 @@ const latestUpdates = CONTENT_CATALOG.slice(0, 6);
       </div>
     </section>
 
-    <!-- 5. 15-Brand Ranking & Directory Table -->
+    <!-- 5. 16-Brand Ranking & Directory Table -->
     <BrandDirectoryTable />
 
     <!-- 6. Full Pricing Matrix Explorer -->
@@ -199,7 +199,7 @@ const latestUpdates = CONTENT_CATALOG.slice(0, 6);
           <p class="indigotile-card-desc">同屏对照线路机制、AI 与流媒体侧重及套餐起步价。</p>
         </a>
         <a href="/brand-scrolls/" class="indigotile-card">
-          <div class="indigotile-card-title">15 家品牌档案分卷</div>
+          <div class="indigotile-card-title">16 家品牌档案分卷</div>
           <p class="indigotile-card-desc">每家服务商均建有独立档案卷宗，集中查证配额、协议与注册入口。</p>
         </a>
       </div>

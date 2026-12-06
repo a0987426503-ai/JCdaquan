@@ -8,7 +8,7 @@ faqs:
   - q: 大佬云的 78GB 和 160GB 不限时包适合哪类用户？
     a: 闲云·随心包（¥99.00/次）与悠云·长享包（¥199.00/次）无每月清零限制，非常适合低频差旅使用，或搭配环球梯等主力月付做跨平台双保险热备份。
 related:
-  - title: 15 家主流机场多维度横向对比
+  - title: 16 家主流机场多维度横向对比
     href: /indigo-catalog/compare.html
   - title: 环球梯万字级深度评测
     href: /brand-scrolls/huanqiuti-review.html

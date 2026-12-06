@@ -176,6 +176,17 @@ export const AFFILIATES: Record<string, AffiliateEntry> = {
     rel: 'nofollow noopener noreferrer',
     target: '_blank',
   },
+  guangsuyun: {
+    id: 'guangsuyun',
+    name: '光速云',
+    url: '/go/guangsuyun',
+    targetUrl: 'https://qscvd.guangzssytt.buzz/#/?code=E0h6nk90',
+    couponCode: null,
+    couponLabel: '直达注册',
+    buttonText: '前往 光速云 注册 / 选购',
+    rel: 'nofollow noopener noreferrer',
+    target: '_blank',
+  },
 };
 
 export function getAffiliate(id: string): AffiliateEntry {

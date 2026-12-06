@@ -124,7 +124,7 @@ const estimatedCouponSavings = computed(() => {
         </table>
       </div>
       <p style="margin: 12px 0 0; font-size: 0.82rem; color: #566376;">
-        注：第 7–15 名品牌（如 {{ BRANDS.slice(6, 10).map((b) => b.name).join('、') }} 等）同样提供多梯度月付/年付方案，具体实时档位与结算价以服务商官网为准。
+        注：第 7–16 名品牌（如 {{ BRANDS.slice(6, 10).map((b) => b.name).join('、') }} 等）同样提供多梯度月付/年付方案，具体实时档位与结算价以服务商官网为准。
       </p>
     </div>
   </div>

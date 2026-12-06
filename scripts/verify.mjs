@@ -47,6 +47,7 @@ const rawAffiliateDomains = [
   'jichang.best',
   'jlyvipaff.com',
   'gntvipaff.cc',
+  'guangzssytt.buzz',
 ];
 
 const issues = [];
@@ -125,6 +126,7 @@ const requiredGoPaths = [
   '/go/kuaili',
   '/go/yuntu',
   '/go/kunpeng',
+  '/go/guangsuyun',
 ];
 
 const indexHtml = fs.readFileSync('docs/.vitepress/dist/index.html', 'utf8');

@@ -48,7 +48,7 @@ faqs:
 | 苹果多端进阶 | Quantumult X / Surge / Stash | 精细化策略组、脚本重写与桌面/移动端规则同步 | [圈 X / Surge / Stash 指南](/client-handbook/quantumultx-surge-stash.html) |
 | Android / 跨平台全能 | Hiddify / Karing / v2rayNG | 基于 sing-box / Xray，对新协议兼容性强 | [sing-box / Hiddify / Karing](/client-handbook/singbox-hiddify-karing.html) |
 
-## 三、全站 15 家收录品牌即时总览
+## 三、全站 16 家收录品牌即时总览
 
 <BrandDirectoryTable />
 
