@@ -32,7 +32,6 @@ const latestUpdates = CONTENT_CATALOG.slice(0, 6);
     <!-- 1. Archive Positioning & Instant Encyclopedia Search -->
     <section class="indigotile-archive-header indigotile-glow-surface">
       <div class="indigotile-archive-kicker">
-        <span class="indigotile-tag indigotile-tag-indigo">{{ SITE_CONFIG.brand }} · {{ SITE_CONFIG.subbrand }}</span>
         <span class="indigotile-tag indigotile-tag-seal">{{ SITE_CONFIG.perspective }}</span>
         <span class="indigotile-tag indigotile-tag-jade">归档更新：{{ SITE_CONFIG.updatedAt }}</span>
       </div>

@@ -57,67 +57,69 @@ onUnmounted(() => {
 
 <template>
   <header class="indigotile-header-wrap">
-    <nav class="indigotile-nav-island" aria-label="主导航">
+    <div class="indigotile-header-inner">
       <a class="indigotile-brand-mark" href="/" @click="closeAll">
         <span class="indigotile-seal-dot" aria-hidden="true">机</span>
         <span>{{ SITE_CONFIG.brand }}</span>
       </a>
 
-      <ul class="indigotile-nav-list">
-        <li
-          v-for="item in NAV_ITEMS"
-          :key="item.label"
-          class="indigotile-nav-item"
-          :class="{ 'is-open': openDropdown === item.label }"
-        >
-          <template v-if="'children' in item && item.children">
-            <button
-              type="button"
-              class="indigotile-nav-trigger"
-              :class="{ 'is-active': isItemActive(item.href, item.children) }"
-              :aria-expanded="openDropdown === item.label"
-              @click.stop="toggleDropdown(item.label)"
-            >
-              <span>{{ item.label }}</span>
-              <span class="indigotile-caret" aria-hidden="true">∨</span>
-            </button>
-            <div class="indigotile-dropdown" role="menu">
+      <nav class="indigotile-nav-island" aria-label="主导航">
+        <ul class="indigotile-nav-list">
+          <li
+            v-for="item in NAV_ITEMS"
+            :key="item.label"
+            class="indigotile-nav-item"
+            :class="{ 'is-open': openDropdown === item.label }"
+          >
+            <template v-if="'children' in item && item.children">
+              <button
+                type="button"
+                class="indigotile-nav-trigger"
+                :class="{ 'is-active': isItemActive(item.href, item.children) }"
+                :aria-expanded="openDropdown === item.label"
+                @click.stop="toggleDropdown(item.label)"
+              >
+                <span>{{ item.label }}</span>
+                <span class="indigotile-caret" aria-hidden="true">∨</span>
+              </button>
+              <div class="indigotile-dropdown" role="menu">
+                <a
+                  v-for="child in item.children"
+                  :key="child.href"
+                  class="indigotile-dropdown-link"
+                  :href="child.href"
+                  role="menuitem"
+                  @click="closeAll"
+                >
+                  {{ child.label }}
+                </a>
+              </div>
+            </template>
+            <template v-else>
               <a
-                v-for="child in item.children"
-                :key="child.href"
-                class="indigotile-dropdown-link"
-                :href="child.href"
-                role="menuitem"
+                class="indigotile-nav-link"
+                :class="{ 'is-active': isItemActive(item.href) }"
+                :href="item.href"
                 @click="closeAll"
               >
-                {{ child.label }}
+                {{ item.label }}
               </a>
-            </div>
-          </template>
-          <template v-else>
-            <a
-              class="indigotile-nav-link"
-              :class="{ 'is-active': isItemActive(item.href) }"
-              :href="item.href"
-              @click="closeAll"
-            >
-              {{ item.label }}
-            </a>
-          </template>
-        </li>
-      </ul>
+            </template>
+          </li>
+        </ul>
 
-      <button
-        type="button"
-        class="indigotile-mobile-toggle"
-        :aria-expanded="mobileOpen"
-        aria-label="展开或收起菜单"
-        @click="mobileOpen = !mobileOpen"
-      >
-        <span>{{ mobileOpen ? '收起' : '菜单' }}</span>
-        <span aria-hidden="true">{{ mobileOpen ? '✕' : '☰' }}</span>
-      </button>
-    </nav>
+        <button
+          type="button"
+          class="indigotile-mobile-toggle"
+          :aria-expanded="mobileOpen"
+          aria-label="展开或收起菜单"
+          @click="mobileOpen = !mobileOpen"
+        >
+          <span>{{ mobileOpen ? '收起' : '菜单' }}</span>
+          <span aria-hidden="true">{{ mobileOpen ? '✕' : '☰' }}</span>
+        </button>
+      </nav>
+    </div>
 
     <div
       class="indigotile-mobile-drawer"

@@ -134,25 +134,27 @@ for (const goPath of requiredGoPaths) {
   }
 }
 
-// Verify Cloudflare Pages _redirects & robots.txt & absence of .htaccess
-const redirectsPath = 'docs/.vitepress/dist/_redirects';
-if (!fs.existsSync(redirectsPath)) {
-  issues.push('[MISSING] docs/.vitepress/dist/_redirects');
-} else {
-  const redirectsText = fs.readFileSync(redirectsPath, 'utf8');
-  if (!redirectsText.includes('/index.html / 301')) issues.push('[MISSING 301 /index.html] _redirects');
-  if (!redirectsText.includes('https://www.jichangdaquan.click/* https://jichangdaquan.click/:splat 301')) {
-    issues.push('[MISSING 301 www] _redirects');
-  }
-  for (const goPath of requiredGoPaths) {
-    if (!new RegExp(`^${goPath}\\s+https://\\S+\\s+302$`, 'm').test(redirectsText)) {
-      issues.push(`[MISSING 302 RULE] ${goPath}`);
-    }
+// Verify absence of invalid _redirects / .htaccess and presence of static /go/*.html redirect stubs
+for (const forbiddenFile of ['docs/public/_redirects', 'docs/.vitepress/dist/_redirects', 'docs/.vitepress/dist/.htaccess']) {
+  if (fs.existsSync(forbiddenFile)) {
+    issues.push(`[FORBIDDEN FILE] ${forbiddenFile} should not exist`);
   }
 }
 
-if (fs.existsSync('docs/.vitepress/dist/.htaccess')) {
-  issues.push('[FORBIDDEN FILE] docs/.vitepress/dist/.htaccess should not exist for CF Pages');
+for (const goPath of requiredGoPaths) {
+  const slug = goPath.replace(/^\/go\//, '');
+  const stubPath = `docs/.vitepress/dist/go/${slug}.html`;
+  if (!fs.existsSync(stubPath)) {
+    issues.push(`[MISSING GO STUB] ${stubPath}`);
+  } else {
+    const stubHtml = fs.readFileSync(stubPath, 'utf8');
+    if (!/http-equiv="refresh"\s+content="0;url=https:\/\/[^"]+"/i.test(stubHtml)) {
+      issues.push(`[INVALID GO STUB REFRESH] ${stubPath}`);
+    }
+    if (!stubHtml.includes('noindex, nofollow')) {
+      issues.push(`[MISSING NOINDEX IN GO STUB] ${stubPath}`);
+    }
+  }
 }
 
 const robotsPath = 'docs/.vitepress/dist/robots.txt';

@@ -36,24 +36,34 @@
   padding: 18px 0 56px;
 }
 
-/* Floating Pill Island Navigation (Desktop Centered) */
+/* Floating Pill Island Navigation (Desktop Centered, Brand Standalone Left) */
 .indigotile-header-wrap {
   position: sticky;
   top: 12px;
   z-index: 70;
-  padding: 0 16px;
+  padding: 0 20px;
   pointer-events: none;
+}
+
+.indigotile-header-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
 }
 
 .indigotile-nav-island {
   pointer-events: auto;
-  margin: 0 auto;
+  grid-column: 2;
+  justify-self: center;
   max-width: fit-content;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
-  padding: 6px 10px 6px 14px;
+  padding: 6px 8px;
   background: rgba(253, 252, 248, 0.94);
   backdrop-filter: blur(12px);
   border: 1px solid var(--indigotile-border-strong);
@@ -62,17 +72,28 @@
 }
 
 .indigotile-brand-mark {
+  pointer-events: auto;
+  justify-self: start;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 4px 10px 4px 2px;
-  margin-right: 4px;
-  border-right: 1px solid var(--indigotile-border);
+  padding: 11px 16px 11px 12px;
+  background: rgba(253, 252, 248, 0.94);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--indigotile-border-strong);
+  border-radius: var(--indigotile-radius-pill);
+  box-shadow: 0 8px 26px rgba(26, 34, 48, 0.08);
   font-family: var(--indigotile-font-serif);
   font-weight: 700;
   font-size: 0.96rem;
+  line-height: 1.4;
   color: var(--indigotile-indigo-deep);
   white-space: nowrap;
+  transition: border-color 0.18s var(--indigotile-ease), box-shadow 0.18s var(--indigotile-ease);
+}
+
+.indigotile-brand-mark:hover {
+  border-color: var(--indigotile-indigo);
 }
 
 .indigotile-seal-dot {
@@ -197,15 +218,26 @@
     padding: 0 12px;
   }
 
-  .indigotile-nav-island {
-    max-width: 100%;
-    width: 100%;
+  .indigotile-header-inner {
+    display: flex;
+    align-items: center;
     justify-content: space-between;
-    padding: 8px 12px;
+    gap: 12px;
+  }
+
+  .indigotile-nav-island {
+    max-width: fit-content;
+    width: auto;
+    padding: 0;
+    background: transparent;
+    backdrop-filter: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   .indigotile-brand-mark {
-    border-right: 0;
+    padding: 8px 14px 8px 10px;
   }
 
   .indigotile-nav-list {
@@ -214,6 +246,10 @@
 
   .indigotile-mobile-toggle {
     display: inline-flex;
+    padding: 8px 14px;
+    background: rgba(253, 252, 248, 0.94);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 26px rgba(26, 34, 48, 0.08);
   }
 
   .indigotile-mobile-drawer.is-open {

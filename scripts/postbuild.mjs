@@ -368,6 +368,25 @@ function rewriteForLocalPreview(html, relPath, inlineCss, depthPrefix, localScri
   return out;
 }
 
+function loadAffiliateRedirects() {
+  const affiliatesPath = path.join(ROOT_DIR, 'docs', 'data', 'affiliates.ts');
+  const src = fs.readFileSync(affiliatesPath, 'utf8');
+  const entries = [];
+  const blockRe = /id:\s*'([a-z0-9-]+)'[\s\S]*?name:\s*'([^']+)'[\s\S]*?targetUrl:\s*'(https:\/\/[^']+)'/g;
+  let m;
+  while ((m = blockRe.exec(src)) !== null) {
+    entries.push({ slug: m[1], name: m[2], destUrl: m[3] });
+  }
+  return entries;
+}
+
+function buildGoRedirectHtml(slug, name, destUrl) {
+  const safeDest = escapeXml(destUrl);
+  const safeTitle = escapeXml(`正在前往 ${name} — ${SITE_BRAND}`);
+  const safeUrlJson = JSON.stringify(destUrl);
+  return `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><meta http-equiv="refresh" content="0;url=${safeDest}"><title>${safeTitle}</title><script>window.location.replace(${safeUrlJson});</script></head><body><p>正在前往 ${escapeXml(name)}：<a href="${safeDest}" rel="nofollow noopener noreferrer">${safeDest}</a></p></body></html>\n`;
+}
+
 function copyDirRecursive(src, dest) {
   fs.mkdirSync(dest, { recursive: true });
   for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
@@ -399,14 +418,28 @@ function main() {
     });
   }
 
-  console.log('2/4 正在生成 sitemap.xml、feed.xml 与校验 robots.txt / _redirects...');
+  console.log('2/4 正在生成 sitemap.xml、feed.xml、robots.txt 与 /go/* 跳转页...');
   const htmlFiles = walkHtmlFiles(DIST_DIR);
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), buildSitemapXml(htmlFiles), 'utf8');
   fs.writeFileSync(path.join(DIST_DIR, 'feed.xml'), buildRssXml(htmlFiles), 'utf8');
   fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), buildRobotsTxt(), 'utf8');
-  const legacyHtaccess = path.join(DIST_DIR, '.htaccess');
-  if (fs.existsSync(legacyHtaccess)) {
-    fs.rmSync(legacyHtaccess, { force: true });
+  for (const legacyFile of ['.htaccess', '_redirects']) {
+    const legacyPath = path.join(DIST_DIR, legacyFile);
+    if (fs.existsSync(legacyPath)) {
+      fs.rmSync(legacyPath, { force: true });
+    }
+  }
+
+  const distGoDir = path.join(DIST_DIR, 'go');
+  if (fs.existsSync(distGoDir)) {
+    fs.rmSync(distGoDir, { recursive: true, force: true });
+  }
+  const affiliateRedirects = loadAffiliateRedirects();
+  if (affiliateRedirects.length > 0) {
+    fs.mkdirSync(distGoDir, { recursive: true });
+    for (const { slug, name, destUrl } of affiliateRedirects) {
+      fs.writeFileSync(path.join(distGoDir, `${slug}.html`), buildGoRedirectHtml(slug, name, destUrl), 'utf8');
+    }
   }
 
   // Ensure 404.html also contains full static fallback HTML if VitePress left <div id="app"></div> empty
@@ -466,21 +499,6 @@ function main() {
     const localScriptRelPath = `${depthPrefix}assets/local-enhance.js`;
     const rewritten = rewriteForLocalPreview(rawHtml, f.rel, inlineCss, depthPrefix, localScriptRelPath);
     fs.writeFileSync(f.full, rewritten, 'utf8');
-  }
-
-  const previewGoDir = path.join(PREVIEW_DIR, 'go');
-  const redirectsFile = path.join(DIST_DIR, '_redirects');
-  if (fs.existsSync(redirectsFile)) {
-    fs.mkdirSync(previewGoDir, { recursive: true });
-    const redirectLines = fs.readFileSync(redirectsFile, 'utf8').split(/\r?\n/);
-    for (const line of redirectLines) {
-      const m = line.trim().match(/^\/go\/([a-z0-9-]+)\s+(https:\/\/\S+)\s+302$/i);
-      if (m) {
-        const [, slug, destUrl] = m;
-        const stub = `<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta http-equiv="refresh" content="0;url=${destUrl}"><title>正在跳转 — ${slug}</title></head><body><p>正在前往目标页面：<a href="${destUrl}" rel="nofollow noopener noreferrer">${destUrl}</a></p></body></html>\n`;
-        fs.writeFileSync(path.join(previewGoDir, `${slug}.html`), stub, 'utf8');
-      }
-    }
   }
 
   console.log('4/4 正在生成根目录快捷入口 本地预览.html...');
