@@ -24,7 +24,7 @@ answerFirst: 本页汇总全站已归档的选型专题、15 家服务商独立�
 - [环球梯万字级深度评测：AI 工具适配、流媒体解锁与 11 档套餐全解析](/brand-scrolls/huanqiuti-review.html)
 - [环球梯品牌数据库档案（#1 主推）](/brand-scrolls/huanqiuti.html)
 - [大佬云品牌档案（#2）](/brand-scrolls/dalaoyun.html) · [榴莲云品牌档案（#3）](/brand-scrolls/liulianyun.html) · [云界线品牌档案（#4）](/brand-scrolls/yunjiexian.html) · [闪电鼠品牌档案（#5）](/brand-scrolls/shandianshu.html) · [神行加速品牌档案（#6）](/brand-scrolls/shenxing.html)
-- [边缘节点（#7）](/brand-scrolls/edgenova.html) · [极连云（#8）](/brand-scrolls/jilianyun.html) · [可信云（#9）](/brand-scrolls/kexinyun.html) · [瞬云（#10）](/brand-scrolls/shunyun.html) · [速界（#11）](/brand-scrolls/sujie.html) · [光年梯（#12）](/brand-scrolls/guangnianti.html) · [快狸快狸（#13）](/brand-scrolls/kuaili.html) · [云图机场（#14）](/brand-scrolls/yuntu.html) · [鲲鹏加速（#15）](/brand-scrolls/kunpeng.html)
+- [极连云（#7）](/brand-scrolls/jilianyun.html) · [边缘节点（#8）](/brand-scrolls/edgenova.html) · [可信云（#9）](/brand-scrolls/kexinyun.html) · [瞬云（#10）](/brand-scrolls/shunyun.html) · [速界（#11）](/brand-scrolls/sujie.html) · [光年梯（#12）](/brand-scrolls/guangnianti.html) · [快狸快狸（#13）](/brand-scrolls/kuaili.html) · [云图机场（#14）](/brand-scrolls/yuntu.html) · [鲲鹏加速（#15）](/brand-scrolls/kunpeng.html)
 
 ## 三、第三方客户端百科（`/client-handbook/`）
 

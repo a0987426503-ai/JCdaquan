@@ -41,7 +41,7 @@ related:
 | **云界线** | 凌云·进阶版 / 御云·高级版 | ¥40(300GB) / ¥66(600GB) | `yjx888` | 600GB 档单价控制克制 <a href="/go/yunjiexian" target="_blank" rel="nofollow noopener noreferrer">前往选购</a> |
 | **神行加速** | 神行·基础包 / 尊享包 | ¥40(260GB) / ¥72(520GB) | `sx0077` | 档位直接，适合多设备观影 <a href="/go/shenxing" target="_blank" rel="nofollow noopener noreferrer">前往选购</a> |
 
-> 提醒：第 7–15 名品牌（如边缘节点、极连云、光年梯等）同样提供多梯度月付/年付可选，具体流量额度、流媒体区域开放状况与结算价格以各服务商官网控制台为准。
+> 提醒：第 7–15 名品牌（如极连云、边缘节点、光年梯等）同样提供多梯度月付/年付可选，具体流量额度、流媒体区域开放状况与结算价格以各服务商官网控制台为准。
 
 ## 三、TikTok 与 Netflix 实操避坑清单
 

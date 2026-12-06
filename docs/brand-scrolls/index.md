@@ -23,6 +23,6 @@ answerFirst: 本卷宗目录集中索引全站建档的 15 家服务商独立档
   - [#5 闪电鼠档案](/brand-scrolls/shandianshu.html)（优惠码 `sds88`）
   - [#6 神行加速档案](/brand-scrolls/shenxing.html)（优惠码 `sx0077`）
 - **扩展梯队（#7–#15）**
-  - [#7 边缘节点](/brand-scrolls/edgenova.html)（`xk808`） · [#8 极连云](/brand-scrolls/jilianyun.html)（`JLY888`） · [#9 可信云](/brand-scrolls/kexinyun.html)（`kxy80`）
+  - [#7 极连云](/brand-scrolls/jilianyun.html)（`JLY888`） · [#8 边缘节点](/brand-scrolls/edgenova.html)（`xk808`） · [#9 可信云](/brand-scrolls/kexinyun.html)（`kxy80`）
   - [#10 瞬云](/brand-scrolls/shunyun.html)（直达注册） · [#11 速界](/brand-scrolls/sujie.html)（`sujie888`） · [#12 光年梯](/brand-scrolls/guangnianti.html)（`GNT80`）
   - [#13 快狸快狸](/brand-scrolls/kuaili.html)（`kl888`） · [#14 云图机场](/brand-scrolls/yuntu.html)（直达注册） · [#15 鲲鹏加速](/brand-scrolls/kunpeng.html)（直达注册）
