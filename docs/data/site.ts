@@ -10,7 +10,7 @@ export const SITE_CONFIG = {
   year: 2026,
   updatedAt: '2026-12-05',
   description:
-    '专注 AI 工具（ChatGPT / Claude / Cursor）、国际流媒体（Netflix / Disney+ / TikTok）与跨境远程工作流的中立选型档案库，收录 16 家主流机场真实档位、客户端百科与协议避坑指南。',
+    '专注 AI 工具（ChatGPT / Claude / Cursor）、国际流媒体（Netflix / Disney+ / TikTok）与跨境远程工作流的中立选型档案库，收录 23 家主流机场真实档位、客户端百科与协议避坑指南。',
 } as const;
 
 export const NAV_ITEMS = [

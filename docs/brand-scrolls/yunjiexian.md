@@ -7,7 +7,7 @@ answerFirst: 云界线在 ¥22.00（150GB）至 ¥66.00（600GB）月付区间�
 related:
   - title: 2026 便宜机场推荐与按量不限时流量包选型
     href: /indigo-catalog/budget-monthly-annual.html
-  - title: 16 家主流机场多维度横向对比
+  - title: 23 家主流机场多维度横向对比
     href: /indigo-catalog/compare.html
 ---
 

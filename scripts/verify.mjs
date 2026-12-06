@@ -48,6 +48,13 @@ const rawAffiliateDomains = [
   'jlyvipaff.com',
   'gntvipaff.cc',
   'guangzssytt.buzz',
+  'wavenetttt.sbs',
+  'lingdongyunttt.homes',
+  'ladderttt.sbs',
+  'flapro.lol',
+  'invisibleattt.sbs',
+  'flyvttt.sbs',
+  'twilightttt.sbs',
 ];
 
 const issues = [];
@@ -127,6 +134,13 @@ const requiredGoPaths = [
   '/go/yuntu',
   '/go/kunpeng',
   '/go/guangsuyun',
+  '/go/langwang',
+  '/go/lingdongyun',
+  '/go/tiziyun',
+  '/go/shanyue',
+  '/go/yinxingren',
+  '/go/feiv',
+  '/go/muguang',
 ];
 
 const indexHtml = fs.readFileSync('docs/.vitepress/dist/index.html', 'utf8');

@@ -234,7 +234,7 @@ onUnmounted(() => {
               <li><a href="/indigo-catalog/">选型总览</a></li>
               <li><a href="/brand-scrolls/huanqiuti-review.html">环球梯万字评测</a></li>
               <li><a href="/indigo-catalog/pricing-matrix.html">套餐价格数据库</a></li>
-              <li><a href="/indigo-catalog/compare.html">16 家品牌横向对比</a></li>
+              <li><a href="/indigo-catalog/compare.html">23 家品牌横向对比</a></li>
               <li><a href="/cost-estimator/">资费与流量测算器</a></li>
             </ul>
           </div>
